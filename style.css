@@ -1,0 +1,46 @@
+body {
+      font-family: Arial, sans-serif;
+      background: rgba(186,225,255);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+
+    }
+    h1 {
+      color: #333;
+    }
+    .menu {
+      margin: 20px 0;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    select, input, button {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      background: #007BFF;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    .card {
+      background: rgb(255,223,186);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 500px;
+      text-align: center;
+    }
+    .joke-type {
+      font-size: 0.9em;
+      color: gray;
+      margin-bottom: 10px;
+    }

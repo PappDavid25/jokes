@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jokes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Lekérdezés</h1>
+
+  <div class="menu">
+    <select id="mode">
+      <option value="random">Random</option>
+      <option value="id">ID alapján</option>
+      <option value="type">Típus alapján</option>
+    </select>
+    <input id="param" type="text" placeholder="Adj meg ID-t vagy típust" style="display:none;">
+    <button id="fetchBtn">Kérj viccet!</button>
+  </div>
+
+  <div id="result" class="card">
+    <p>Vicc itt fog megjelenni...</p>
+  </div>
+</body>
+</html>
